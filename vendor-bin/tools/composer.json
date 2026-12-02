@@ -24,7 +24,7 @@
     },
     "extra": {
         "symfony": {
-            "require": "7.4.*"
+            "require": "^7.4 || ^8.0"
         }
     }
 }
